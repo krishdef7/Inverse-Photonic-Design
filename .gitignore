@@ -8,9 +8,9 @@ venv/
 .env
 
 # Data / outputs
-outputs/
-data/
-figures/
+/outputs/
+/data/
+/figures/
 
 # VS Code
 .vscode/
